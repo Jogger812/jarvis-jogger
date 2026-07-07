@@ -71,3 +71,23 @@ Telegram-бот (Grammy + Claude Code CLI). Позволяет общаться 
 
 ### .claude/skills/
 4 предустановленных скилла: discovery-interview (сбор ТЗ), content-creator (контент), fullstack-developer (код), frontend-design (дизайн). Подробнее — в .claude/skills/README.md.
+
+## Моя команда — скиллы и плагины
+
+**Установленные скиллы:**
+1. **discovery-interview** — интервью из 10 вопросов, сбор требований
+2. **content-creator** — создание контента, статей, сценариев
+3. **fullstack-developer** — разработка бэка и фронта
+4. **frontend-design** — дизайн web-интерфейсов, UI/UX
+5. **server-setup** — развёртывание на VPS, инфраструктура
+6. **reminder** — напоминания о задачах и сроках
+
+**Плагины:**
+- **Superpowers** (claude-plugins-official) — браузер, файлы, расширенная контекстная память
+
+**Применение:**
+- Когда нужно спроектировать что-то новое → discovery-interview
+- Когда нужно написать текст → content-creator
+- Когда нужно написать код → fullstack-developer или frontend-design для UI
+- Когда нужно развернуть на сервер → server-setup
+- Когда нужны красивые интерфейсы → frontend-design
