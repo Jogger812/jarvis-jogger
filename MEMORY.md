@@ -32,6 +32,7 @@
 
 - **VPS (Beget):** 82.202.130.2 — сервер Агента, установлен 9 июля 2026. Node.js, Claude Code CLI, VS Code Tunnel (`rfbfzvtmzl`), Telegram-бот
 - Файлы Агента на сервере: `/home/agent/workspace/`
+- **Deepgram (голосовые сообщения)** — настроен и работает с 9 июля 2026. Ключ выпущен с ролью Default, лежит в `/home/agent/.agent/.env` на сервере
 
 ---
 
